@@ -1,0 +1,4 @@
+interface:
+  display_name: "工作树回收审计"
+  short_description: "回收 Git 工作树前只读检查本地改动、独有提交和登记状态"
+  default_prompt: "使用 $worktree-cleanup-audit 检查此 Git 工作树是否符合回收条件，只执行只读检查。"

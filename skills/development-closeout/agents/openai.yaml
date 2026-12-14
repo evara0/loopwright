@@ -1,0 +1,7 @@
+interface:
+  display_name: "开发收尾"
+  short_description: "协调开发交付、集成冒烟、按授权推送，以及回收工作区和归档开发会话"
+  default_prompt: "使用 $development-closeout 收尾这项已通过 Agent 验收的任务，先核对交付和验收记录，并根据已有授权推进。任务："
+
+policy:
+  allow_implicit_invocation: false
